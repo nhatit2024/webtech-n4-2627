@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng ký | Khám phá Mỹ Tho</title>
+  <meta name="description" content="Đăng ký tài khoản trên website Khám phá Mỹ Tho với kiểm tra mật khẩu và xác nhận điều khoản.">
+  <link rel="icon" href="assets/img/hero-binh-minh.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+</head>
+<body data-page="account">
+  <a class="visually-hidden-focusable" href="#main-content">Bỏ qua điều hướng</a>
+  <nav class="navbar navbar-expand-xl navbar-mt sticky-top" id="mainNav" aria-label="Menu chính">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-mt" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><i class="bi bi-water"></i></span>
+        Khám phá Mỹ Tho
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false" aria-label="Mở menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-xl-center gap-xl-1">
+          <li class="nav-item"><a class="nav-link" data-nav="index" href="index.html">Trang chủ</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="about" href="about.html">Giới thiệu</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="destinations" href="destinations.html">Điểm đến</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="tours" href="tours.html">Tour</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="gallery" href="gallery.html">Thư viện</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="news" href="news.html">Tin tức</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="guide" href="guide.html">Cẩm nang</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="contact" href="contact.html">Liên hệ</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="bi bi-person-circle me-1"></i>Tài khoản
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Đăng nhập</a></li>
+              <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Đăng ký</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="my-bookings.html"><i class="bi bi-journal-check me-2"></i>Đơn đặt tour</a></li>
+              <li><a class="dropdown-item" href="profile.html"><i class="bi bi-person-vcard me-2"></i>Hồ sơ cá nhân</a></li>
+              <li><a class="dropdown-item" href="feedback.html"><i class="bi bi-chat-heart me-2"></i>Góp ý</a></li>
+            </ul>
+          </li>
+          <li class="nav-item ms-xl-2 mt-2 mt-xl-0">
+            <a class="btn btn-primary btn-sm px-3" href="booking.html"><i class="bi bi-calendar2-check me-1"></i>Đặt tour</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main id="main-content">
+    <header class="page-banner">
+      <div class="container">
+        <h1>Đăng ký tài khoản</h1>
+        <p>Tạo tài khoản để lưu đơn đặt tour và nhận gợi ý hành trình phù hợp.</p>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Đăng ký</li>
+          </ol>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7">
+            <div class="form-card">
+              <h2 class="h5 mb-1">Thông tin tài khoản</h2>
+              <p class="form-hint mb-4">Tài khoản chỉ mang tính mô phỏng, không gửi dữ liệu lên máy chủ.</p>
+              <form id="registerForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="rgName">Họ và tên <span class="required-mark">*</span></label>
+                    <input type="text" class="form-control" id="rgName" name="name" autocomplete="name" placeholder="Nguyễn Văn A">
+                    <div class="error-text" data-error-for="rgName">Vui lòng nhập họ tên (ít nhất 2 ký tự).</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="rgUser">Tên đăng nhập <span class="required-mark">*</span></label>
+                    <input type="text" class="form-control" id="rgUser" name="username" autocomplete="username" placeholder="nguyenvana">
+                    <div class="error-text" data-error-for="rgUser">Tên đăng nhập gồm 4–20 ký tự chữ, số hoặc dấu gạch dưới.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="rgEmail">Email <span class="required-mark">*</span></label>
+                    <input type="email" class="form-control" id="rgEmail" name="email" autocomplete="email" placeholder="ban@example.com">
+                    <div class="error-text" data-error-for="rgEmail">Email không đúng định dạng.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="rgBirth">Ngày sinh</label>
+                    <input type="date" class="form-control" id="rgBirth" name="birth" max="2010-12-31">
+                    <div class="error-text" data-error-for="rgBirth">Ngày sinh không hợp lệ (phải trước năm 2010).</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="rgPass">Mật khẩu <span class="required-mark">*</span></label>
+                    <div class="input-group">
+                      <input type="password" class="form-control" id="rgPass" name="password" autocomplete="new-password" placeholder="Ít nhất 8 ký tự">
+                      <button class="btn btn-outline-primary toggle-pass" type="button" data-target="rgPass" aria-label="Hiện hoặc ẩn mật khẩu"><i class="bi bi-eye"></i></button>
+                    </div>
+                    <div class="error-text" data-error-for="rgPass">Mật khẩu tối thiểu 8 ký tự, gồm chữ và số.</div>
+                    <div class="progress mt-2" style="height: 6px;" aria-hidden="true">
+                      <div class="progress-bar bg-danger" id="passStrength" style="width: 0%;"></div>
+                    </div>
+                    <div class="form-hint" id="passStrengthText">Độ mạnh mật khẩu: chưa nhập</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="rgConfirm">Nhập lại mật khẩu <span class="required-mark">*</span></label>
+                    <input type="password" class="form-control" id="rgConfirm" name="confirm" autocomplete="new-password" placeholder="Nhập lại mật khẩu">
+                    <div class="error-text" data-error-for="rgConfirm">Mật khẩu nhập lại không khớp.</div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="rgAgree" name="agree">
+                      <label class="form-check-label" for="rgAgree">Tôi đồng ý với điều khoản sử dụng và chính sách bảo mật (mô phỏng).</label>
+                    </div>
+                    <div class="error-text" data-error-for="rgAgree">Bạn cần đồng ý với điều khoản.</div>
+                  </div>
+                  <div class="col-12 d-flex flex-wrap gap-2">
+                    <button class="btn btn-primary" type="submit"><i class="bi bi-person-plus me-1"></i>Tạo tài khoản</button>
+                    <button class="btn btn-outline-primary" type="reset">Nhập lại</button>
+                  </div>
+                </div>
+              </form>
+              <div class="alert alert-soft-success mt-4 d-none" id="registerSuccess" role="status">
+                <i class="bi bi-check-circle me-1"></i>
+                <span id="registerSuccessText">Đăng ký thành công (mô phỏng)! Bạn có thể đăng nhập ngay.</span>
+              </div>
+              <p class="mt-3 mb-0 small text-muted">Đã có tài khoản? <a href="login.html">Đăng nhập</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer-mt">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand mb-2"><i class="bi bi-water me-1"></i>Khám phá Mỹ Tho</div>
+          <p class="mb-3 small">Website du lịch Mỹ Tho — đồ án môn Công nghệ Web. Toàn bộ giá tour, lịch trình và
+            thông tin liên hệ là dữ liệu mẫu do nhóm biên soạn để minh họa.</p>
+          <div class="d-flex gap-2">
+            <a href="contact.html" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Liên hệ"><i class="bi bi-envelope"></i></a>
+            <a href="gallery.html" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Thư viện ảnh"><i class="bi bi-images"></i></a>
+            <a href="faq.html" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Câu hỏi thường gặp"><i class="bi bi-question-circle"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Khám phá</h6>
+          <ul class="footer-links">
+            <li><a href="about.html">Giới thiệu Mỹ Tho</a></li>
+            <li><a href="destinations.html">Điểm đến</a></li>
+            <li><a href="gallery.html">Thư viện ảnh</a></li>
+            <li><a href="news.html">Tin tức</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Dịch vụ</h6>
+          <ul class="footer-links">
+            <li><a href="tours.html">Danh sách tour</a></li>
+            <li><a href="schedule.html">Lịch khởi hành</a></li>
+            <li><a href="booking.html">Đặt tour</a></li>
+            <li><a href="checkout.html">Thanh toán</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Hỗ trợ</h6>
+          <ul class="footer-links">
+            <li><a href="guide.html">Cẩm nang du lịch</a></li>
+            <li><a href="faq.html">Câu hỏi thường gặp</a></li>
+            <li><a href="feedback.html">Gửi góp ý</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Tài khoản</h6>
+          <ul class="footer-links">
+            <li><a href="login.html">Đăng nhập</a></li>
+            <li><a href="register.html">Đăng ký</a></li>
+            <li><a href="my-bookings.html">Đơn đặt tour</a></li>
+            <li><a href="profile.html">Hồ sơ cá nhân</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+        <span>&copy; <span data-year>2026</span> Khám phá Mỹ Tho — Đồ án Công nghệ Web, nhóm 2 sinh viên.</span>
+        <span>Hình ảnh, âm thanh, video: Wikimedia Commons (giấy phép tự do).</span>
+      </div>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Lên đầu trang">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/account.js"></script>
+</body>
+</html>

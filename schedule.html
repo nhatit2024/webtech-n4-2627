@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lịch khởi hành | Khám phá Mỹ Tho</title>
+  <meta name="description" content="Lịch khởi hành các tour Mỹ Tho theo tháng, giá tour, trạng thái còn chỗ và nút đặt tour.">
+  <link rel="icon" href="assets/img/hero-binh-minh.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+</head>
+<body data-page="schedule">
+  <a class="visually-hidden-focusable" href="#main-content">Bỏ qua điều hướng</a>
+  <nav class="navbar navbar-expand-xl navbar-mt sticky-top" id="mainNav" aria-label="Menu chính">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-mt" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><i class="bi bi-water"></i></span>
+        Khám phá Mỹ Tho
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false" aria-label="Mở menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-xl-center gap-xl-1">
+          <li class="nav-item"><a class="nav-link" data-nav="index" href="index.html">Trang chủ</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="about" href="about.html">Giới thiệu</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="destinations" href="destinations.html">Điểm đến</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="tours" href="tours.html">Tour</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="gallery" href="gallery.html">Thư viện</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="news" href="news.html">Tin tức</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="guide" href="guide.html">Cẩm nang</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="contact" href="contact.html">Liên hệ</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="bi bi-person-circle me-1"></i>Tài khoản
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Đăng nhập</a></li>
+              <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Đăng ký</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="my-bookings.html"><i class="bi bi-journal-check me-2"></i>Đơn đặt tour</a></li>
+              <li><a class="dropdown-item" href="profile.html"><i class="bi bi-person-vcard me-2"></i>Hồ sơ cá nhân</a></li>
+              <li><a class="dropdown-item" href="feedback.html"><i class="bi bi-chat-heart me-2"></i>Góp ý</a></li>
+            </ul>
+          </li>
+          <li class="nav-item ms-xl-2 mt-2 mt-xl-0">
+            <a class="btn btn-primary btn-sm px-3" href="booking.html"><i class="bi bi-calendar2-check me-1"></i>Đặt tour</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main id="main-content">
+    <header class="page-banner">
+      <div class="container">
+        <h1>Lịch khởi hành</h1>
+        <p>Tra cứu lịch tour theo tháng, xem trạng thái chỗ và đặt giữ chỗ ngay.</p>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+            <li class="breadcrumb-item"><a href="tours.html">Tour</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Lịch khởi hành</li>
+          </ol>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar row g-3 align-items-end mb-4">
+          <div class="col-md-4 col-lg-3">
+            <label class="form-label" for="monthFilter">Lọc theo tháng khởi hành</label>
+            <select class="form-select" id="monthFilter">
+              <option value="">Tất cả các tháng</option>
+              <option value="1">Tháng 1/2027</option>
+              <option value="2">Tháng 2/2027</option>
+              <option value="3">Tháng 3/2027</option>
+              <option value="4">Tháng 4/2027</option>
+              <option value="5">Tháng 5/2027</option>
+              <option value="6">Tháng 6/2027</option>
+            </select>
+          </div>
+          <div class="col-md-8 col-lg-9 d-flex flex-wrap gap-2 justify-content-md-end">
+            <span class="stat-badge stat-ok align-self-center">Còn chỗ</span>
+            <span class="stat-badge stat-warn align-self-center">Sắp đầy</span>
+            <span class="stat-badge stat-off align-self-center">Hết chỗ</span>
+          </div>
+        </div>
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+          <p class="result-count mb-0" id="scheduleCount" aria-live="polite">Hiển thị 10 / 10 lịch khởi hành</p>
+          <span class="form-hint">Lịch trình minh họa cho năm 2027</span>
+        </div>
+        <div class="table-responsive table-mt">
+          <table class="table table-hover align-middle mb-0">
+            <thead>
+              <tr>
+                <th scope="col">Tour &amp; ngày khởi hành</th>
+                <th scope="col">Tháng</th>
+                <th scope="col">Giá / khách</th>
+                <th scope="col">Trạng thái</th>
+                <th scope="col">Thao tác</th>
+              </tr>
+            </thead>
+            <tbody id="scheduleBody">
+              <tr data-month="1">
+                <td>
+                  <strong>Tour Cù lao Thới Sơn nửa ngày</strong><br>
+                  <span class="small text-muted"><i class="bi bi-calendar3 me-1"></i>Thứ Bảy hằng tuần</span>
+                </td>
+                <td class="text-nowrap">Tháng 1/2027</td>
+                <td class="text-nowrap price-text">320.000đ</td>
+                <td><span class="stat-badge stat-ok">Còn chỗ</span></td>
+                <td class="text-nowrap">
+                  <button type="button" class="btn btn-outline-primary btn-sm btn-schedule-view" data-index="0">
+                    <i class="bi bi-eye"></i><span class="d-none d-xl-inline ms-1">Chi tiết</span>
+                  </button>
+                  <a class="btn btn-primary btn-sm" href="booking.html" aria-disabled="false">Đặt</a>
+                </td>
+              </tr>
+              <tr data-month="1">
+                <td>
+                  <strong>Tour Cù lao Thới Sơn nửa ngày</strong><br>
+                  <span class="small text-muted"><i class="bi bi-calendar3 me-1"></i>Chủ Nhật hằng tuần</span>
+                </td>
+                <td class="text-nowrap">Tháng 1/2027</td>
+                <td class="text-nowrap price-text">320.000đ</td>
+                <td><span class="stat-badge stat-ok">Còn chỗ</span></td>
+                <td class="text-nowrap">
+                  <button type="button" class="btn btn-outline-primary btn-sm btn-schedule-view" data-index="1">
+                    <i class="bi bi-eye"></i><span class="d-none d-xl-inline ms-1">Chi tiết</span>
+                  </button>
+                  <a class="btn btn-primary btn-sm" href="booking.html" aria-disabled="false">Đặt</a>
+                </td>
+              </tr>
+              <tr data-month="1">
+                <td>
+                  <strong>Tour Chùa Vĩnh Tràng – Bờ kè sông Bảo Định</strong><br>
+                  <span class="small text-muted"><i class="bi bi-calendar3 me-1"></i>14/01/2027</span>
+                </td>
+                <td class="text-nowrap">Tháng 1/2027</td>
+                <td class="text-nowrap price-text">250.000đ</td>
+                <td><span class="stat-badge stat-warn">Sắp đầy</span></td>
+                <td class="text-nowrap">
+                  <button type="button" class="btn btn-outline-primary btn-sm btn-schedule-view" data-index="2">
+                    <i class="bi bi-eye"></i><span class="d-none d-xl-inline ms-1">Chi tiết</span>
+                  </button>
+                  <a class="btn btn-primary btn-sm" href="booking.html" aria-disabled="false">Đặt</a>
+                </td>
+              </tr>
+              <tr data-month="2">
+                <td>
+                  <strong>Tour ẩm thực đêm Mỹ Tho</strong><br>
+                  <span class="small text-muted"><i class="bi bi-calendar3 me-1"></i>18/02/2027, 25/02/2027</span>
+                </td>
+                <td class="text-nowrap">Tháng 2/2027</td>
+                <td class="text-nowrap price-text">390.000đ</td>
+                <td><span class="stat-badge stat-ok">Còn chỗ</span></td>
+                <td class="text-nowrap">
+                  <button type="button" class="btn btn-outline-primary btn-sm btn-schedule-view" data-index="3">
+                    <i class="bi bi-eye"></i><span class="d-none d-xl-inline ms-1">Chi tiết</span>
+                  </button>
+                  <a class="btn btn-primary btn-sm" href="booking.html" aria-disabled="false">Đặt</a>
+                </td>
+              </tr>
+              <tr data-month="3">
+                <td>
+                  <strong>Tour xe đạp làng quê Mỹ Tho</strong><br>
+                  <span class="small text-muted"><i class="bi bi-calendar3 me-1"></i>07/03/2027, 14/03/2027</span>
+                </td>
+                <td class="text-nowrap">Tháng 3/2027</td>
+                <td class="text-nowrap price-text">280.000đ</td>
+                <td><span class="stat-badge stat-ok">Còn chỗ</span></td>
+                <td class="text-nowrap">
+                  <button type="button" class="btn btn-outline-primary btn-sm btn-schedule-view" data-index="4">
+                    <i class="bi bi-eye"></i><span class="d-none d-xl-inline ms-1">Chi tiết</span>
+                  </button>
+                  <a class="btn btn-primary btn-sm" href="booking.html" aria-disabled="false">Đặt</a>
+                </td>
+              </tr>
+              <tr data-month="3">
+                <td>
+                  <strong>Tour Mỹ Tho – cầu Rạch Miễu – Bến Tre</strong><br>
+                  <span class="small text-muted"><i class="bi bi-calendar3 me-1"></i>21/03/2027</span>
+                </td>
+                <td class="text-nowrap">Tháng 3/2027</td>
+                <td class="text-nowrap price-text">520.000đ</td>
+                <td><span class="stat-badge stat-warn">Sắp đầy</span></td>
+                <td class="text-nowrap">
+                  <button type="button" class="btn btn-outline-primary btn-sm btn-schedule-view" data-index="5">
+                    <i class="bi bi-eye"></i><span class="d-none d-xl-inline ms-1">Chi tiết</span>
+                  </button>
+                  <a class="btn btn-primary btn-sm" href="booking.html" aria-disabled="false">Đặt</a>
+                </td>
+              </tr>
+              <tr data-month="4">
+                <td>
+                  <strong>Tour sông Tiền bình minh bằng thuyền</strong><br>
+                  <span class="small text-muted"><i class="bi bi-calendar3 me-1"></i>Mỗi ngày trong tháng 4</span>
+                </td>
+                <td class="text-nowrap">Tháng 4/2027</td>
+                <td class="text-nowrap price-text">450.000đ</td>
+                <td><span class="stat-badge stat-ok">Còn chỗ</span></td>
+                <td class="text-nowrap">
+                  <button type="button" class="btn btn-outline-primary btn-sm btn-schedule-view" data-index="6">
+                    <i class="bi bi-eye"></i><span class="d-none d-xl-inline ms-1">Chi tiết</span>
+                  </button>
+                  <a class="btn btn-primary btn-sm" href="booking.html" aria-disabled="false">Đặt</a>
+                </td>
+              </tr>
+              <tr data-month="4">
+                <td>
+                  <strong>Tour Mỹ Tho về đêm</strong><br>
+                  <span class="small text-muted"><i class="bi bi-calendar3 me-1"></i>Thứ Sáu, Thứ Bảy hằng tuần</span>
+                </td>
+                <td class="text-nowrap">Tháng 4/2027</td>
+                <td class="text-nowrap price-text">300.000đ</td>
+                <td><span class="stat-badge stat-ok">Còn chỗ</span></td>
+                <td class="text-nowrap">
+                  <button type="button" class="btn btn-outline-primary btn-sm btn-schedule-view" data-index="7">
+                    <i class="bi bi-eye"></i><span class="d-none d-xl-inline ms-1">Chi tiết</span>
+                  </button>
+                  <a class="btn btn-primary btn-sm" href="booking.html" aria-disabled="false">Đặt</a>
+                </td>
+              </tr>
+              <tr data-month="5">
+                <td>
+                  <strong>Tour tâm linh Vĩnh Tràng – Cao Đài</strong><br>
+                  <span class="small text-muted"><i class="bi bi-calendar3 me-1"></i>11/05/2027</span>
+                </td>
+                <td class="text-nowrap">Tháng 5/2027</td>
+                <td class="text-nowrap price-text">350.000đ</td>
+                <td><span class="stat-badge stat-off">Hết chỗ</span></td>
+                <td class="text-nowrap">
+                  <button type="button" class="btn btn-outline-primary btn-sm btn-schedule-view" data-index="8">
+                    <i class="bi bi-eye"></i><span class="d-none d-xl-inline ms-1">Chi tiết</span>
+                  </button>
+                  <a class="btn btn-primary btn-sm disabled" href="booking.html" aria-disabled="true">Đặt</a>
+                </td>
+              </tr>
+              <tr data-month="6">
+                <td>
+                  <strong>Tour Cù lao Thới Sơn nửa ngày</strong><br>
+                  <span class="small text-muted"><i class="bi bi-calendar3 me-1"></i>Mỗi ngày trong tháng 6</span>
+                </td>
+                <td class="text-nowrap">Tháng 6/2027</td>
+                <td class="text-nowrap price-text">320.000đ</td>
+                <td><span class="stat-badge stat-ok">Còn chỗ</span></td>
+                <td class="text-nowrap">
+                  <button type="button" class="btn btn-outline-primary btn-sm btn-schedule-view" data-index="9">
+                    <i class="bi bi-eye"></i><span class="d-none d-xl-inline ms-1">Chi tiết</span>
+                  </button>
+                  <a class="btn btn-primary btn-sm" href="booking.html" aria-disabled="false">Đặt</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="empty-state mt-4 d-none" id="scheduleEmpty">
+          <i class="bi bi-calendar-x fs-2 d-block mb-2"></i>
+          <p class="mb-2">Không có lịch khởi hành trong tháng này.</p>
+          <button class="btn btn-primary btn-sm" type="button" id="scheduleReset">Xem tất cả các tháng</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal fade" id="scheduleModal" tabindex="-1" aria-labelledby="scheduleModalTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="scheduleModalTitle">Chi tiết lịch khởi hành</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+          </div>
+          <div class="modal-body">
+            <ul class="info-list mb-0" id="scheduleModalBody"></ul>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-primary" data-bs-dismiss="modal">Đóng</button>
+            <a class="btn btn-primary" id="scheduleModalBook" href="booking.html">Đặt tour này</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+  <footer class="footer-mt">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand mb-2"><i class="bi bi-water me-1"></i>Khám phá Mỹ Tho</div>
+          <p class="mb-3 small">Website du lịch Mỹ Tho — đồ án môn Công nghệ Web. Toàn bộ giá tour, lịch trình và
+            thông tin liên hệ là dữ liệu mẫu do nhóm biên soạn để minh họa.</p>
+          <div class="d-flex gap-2">
+            <a href="contact.html" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Liên hệ"><i class="bi bi-envelope"></i></a>
+            <a href="gallery.html" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Thư viện ảnh"><i class="bi bi-images"></i></a>
+            <a href="faq.html" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Câu hỏi thường gặp"><i class="bi bi-question-circle"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Khám phá</h6>
+          <ul class="footer-links">
+            <li><a href="about.html">Giới thiệu Mỹ Tho</a></li>
+            <li><a href="destinations.html">Điểm đến</a></li>
+            <li><a href="gallery.html">Thư viện ảnh</a></li>
+            <li><a href="news.html">Tin tức</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Dịch vụ</h6>
+          <ul class="footer-links">
+            <li><a href="tours.html">Danh sách tour</a></li>
+            <li><a href="schedule.html">Lịch khởi hành</a></li>
+            <li><a href="booking.html">Đặt tour</a></li>
+            <li><a href="checkout.html">Thanh toán</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Hỗ trợ</h6>
+          <ul class="footer-links">
+            <li><a href="guide.html">Cẩm nang du lịch</a></li>
+            <li><a href="faq.html">Câu hỏi thường gặp</a></li>
+            <li><a href="feedback.html">Gửi góp ý</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Tài khoản</h6>
+          <ul class="footer-links">
+            <li><a href="login.html">Đăng nhập</a></li>
+            <li><a href="register.html">Đăng ký</a></li>
+            <li><a href="my-bookings.html">Đơn đặt tour</a></li>
+            <li><a href="profile.html">Hồ sơ cá nhân</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+        <span>&copy; <span data-year>2026</span> Khám phá Mỹ Tho — Đồ án Công nghệ Web, nhóm 2 sinh viên.</span>
+        <span>Hình ảnh, âm thanh, video: Wikimedia Commons (giấy phép tự do).</span>
+      </div>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Lên đầu trang">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/tours.js"></script>
+</body>
+</html>
