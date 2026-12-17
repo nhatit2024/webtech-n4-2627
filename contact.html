@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liên hệ | Khám phá Mỹ Tho</title>
+  <meta name="description" content="Liên hệ với nhóm thực hiện website Khám phá Mỹ Tho: gửi tin nhắn, email, bản đồ và giờ làm việc.">
+  <link rel="icon" href="assets/img/hero-binh-minh.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+</head>
+<body data-page="contact">
+  <a class="visually-hidden-focusable" href="#main-content">Bỏ qua điều hướng</a>
+  <nav class="navbar navbar-expand-xl navbar-mt sticky-top" id="mainNav" aria-label="Menu chính">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-mt" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><i class="bi bi-water"></i></span>
+        Khám phá Mỹ Tho
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false" aria-label="Mở menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-xl-center gap-xl-1">
+          <li class="nav-item"><a class="nav-link" data-nav="index" href="index.html">Trang chủ</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="about" href="about.html">Giới thiệu</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="destinations" href="destinations.html">Điểm đến</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="tours" href="tours.html">Tour</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="gallery" href="gallery.html">Thư viện</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="news" href="news.html">Tin tức</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="guide" href="guide.html">Cẩm nang</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="contact" href="contact.html">Liên hệ</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="bi bi-person-circle me-1"></i>Tài khoản
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Đăng nhập</a></li>
+              <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Đăng ký</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="my-bookings.html"><i class="bi bi-journal-check me-2"></i>Đơn đặt tour</a></li>
+              <li><a class="dropdown-item" href="profile.html"><i class="bi bi-person-vcard me-2"></i>Hồ sơ cá nhân</a></li>
+              <li><a class="dropdown-item" href="feedback.html"><i class="bi bi-chat-heart me-2"></i>Góp ý</a></li>
+            </ul>
+          </li>
+          <li class="nav-item ms-xl-2 mt-2 mt-xl-0">
+            <a class="btn btn-primary btn-sm px-3" href="booking.html"><i class="bi bi-calendar2-check me-1"></i>Đặt tour</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main id="main-content">
+    <header class="page-banner">
+      <div class="container">
+        <h1>Liên hệ</h1>
+        <p>Gửi câu hỏi, góp ý hoặc đề nghị hợp tác — nhóm sẽ phản hồi qua email trong vòng 24 giờ.</p>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Liên hệ</li>
+          </ol>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-7">
+            <div class="form-card">
+              <h2 class="h5 mb-1">Gửi tin nhắn cho nhóm</h2>
+              <p class="form-hint mb-4">Các trường có dấu <span class="required-mark">*</span> là bắt buộc.</p>
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="cName">Họ và tên <span class="required-mark">*</span></label>
+                    <input type="text" class="form-control" id="cName" name="name" autocomplete="name" placeholder="Nguyễn Văn A">
+                    <div class="error-text" data-error-for="cName">Vui lòng nhập họ tên (ít nhất 2 ký tự).</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="cEmail">Email <span class="required-mark">*</span></label>
+                    <input type="email" class="form-control" id="cEmail" name="email" autocomplete="email" placeholder="ban@example.com">
+                    <div class="error-text" data-error-for="cEmail">Email không đúng định dạng (ví dụ: ban@example.com).</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="cPhone">Số điện thoại</label>
+                    <input type="tel" class="form-control" id="cPhone" name="phone" autocomplete="tel" placeholder="09xx xxx xxx" inputmode="numeric">
+                    <div class="error-text" data-error-for="cPhone">Số điện thoại phải gồm 10 chữ số (ví dụ: 0912345678).</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="cSubject">Chủ đề <span class="required-mark">*</span></label>
+                    <select class="form-select" id="cSubject" name="subject">
+                      <option value="">— Chọn chủ đề —</option>
+                      <option value="tour">Hỏi về tour</option>
+                      <option value="booking">Hỗ trợ đặt tour</option>
+                      <option value="feedback">Góp ý website</option>
+                      <option value="partner">Hợp tác</option>
+                      <option value="other">Khác</option>
+                    </select>
+                    <div class="error-text" data-error-for="cSubject">Vui lòng chọn một chủ đề.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="cMessage">Nội dung <span class="required-mark">*</span></label>
+                    <textarea class="form-control" id="cMessage" name="message" rows="5" maxlength="500" placeholder="Nhập nội dung cần trao đổi..."></textarea>
+                    <div class="d-flex justify-content-between">
+                      <div class="error-text" data-error-for="cMessage">Nội dung cần ít nhất 10 ký tự.</div>
+                      <span class="form-hint ms-auto"><span id="cCount">0</span>/500 ký tự</span>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="cAgree" name="agree">
+                      <label class="form-check-label" for="cAgree">Tôi đồng ý để nhóm sử dụng email nhằm phản hồi yêu cầu này.</label>
+                    </div>
+                    <div class="error-text" data-error-for="cAgree">Bạn cần đồng ý trước khi gửi.</div>
+                  </div>
+                  <div class="col-12 d-flex flex-wrap gap-2">
+                    <button class="btn btn-primary" type="submit"><i class="bi bi-send me-1"></i>Gửi tin nhắn</button>
+                    <button class="btn btn-outline-primary" type="reset">Nhập lại</button>
+                  </div>
+                </div>
+              </form>
+              <div class="alert alert-soft-success mt-4 d-none" id="contactSuccess" role="status">
+                <i class="bi bi-check-circle me-1"></i>
+                <span id="contactSuccessText">Cảm ơn bạn! Tin nhắn đã được ghi nhận (mô phỏng).</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="sidebar-card mb-4">
+              <h2 class="h6 mb-3">Thông tin liên hệ</h2>
+              <ul class="info-list">
+                <li><span class="label"><i class="bi bi-geo-alt me-1"></i>Địa chỉ</span><span class="value">TP. Mỹ Tho, Đồng Tháp</span></li>
+                <li><span class="label"><i class="bi bi-envelope me-1"></i>Email</span><span class="value">khamphamytho@example.com</span></li>
+                <li><span class="label"><i class="bi bi-telephone me-1"></i>Hotline</span><span class="value">0273 000 0000</span></li>
+                <li><span class="label"><i class="bi bi-clock me-1"></i>Giờ làm việc</span><span class="value">8:00 – 17:30 (T2 – T6)</span></li>
+              </ul>
+              <p class="form-hint mt-2 mb-0">Thông tin liên hệ là dữ liệu mẫu cho đồ án.</p>
+            </div>
+            <div class="ratio ratio-4x3 rounded-4 overflow-hidden shadow-sm">
+              <iframe title="Bản đồ Mỹ Tho" src="https://www.google.com/maps?q=Ch%C3%B9a+V%C4%A9nh+Tr%C3%A0ng,+M%E1%BB%B9+Tho,+%C4%90%E1%BB%93ng+Th%C3%A1p&output=embed"
+                      loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer-mt">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand mb-2"><i class="bi bi-water me-1"></i>Khám phá Mỹ Tho</div>
+          <p class="mb-3 small">Website du lịch Mỹ Tho — đồ án môn Công nghệ Web. Toàn bộ giá tour, lịch trình và
+            thông tin liên hệ là dữ liệu mẫu do nhóm biên soạn để minh họa.</p>
+          <div class="d-flex gap-2">
+            <a href="contact.html" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Liên hệ"><i class="bi bi-envelope"></i></a>
+            <a href="gallery.html" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Thư viện ảnh"><i class="bi bi-images"></i></a>
+            <a href="faq.html" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Câu hỏi thường gặp"><i class="bi bi-question-circle"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Khám phá</h6>
+          <ul class="footer-links">
+            <li><a href="about.html">Giới thiệu Mỹ Tho</a></li>
+            <li><a href="destinations.html">Điểm đến</a></li>
+            <li><a href="gallery.html">Thư viện ảnh</a></li>
+            <li><a href="news.html">Tin tức</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Dịch vụ</h6>
+          <ul class="footer-links">
+            <li><a href="tours.html">Danh sách tour</a></li>
+            <li><a href="schedule.html">Lịch khởi hành</a></li>
+            <li><a href="booking.html">Đặt tour</a></li>
+            <li><a href="checkout.html">Thanh toán</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Hỗ trợ</h6>
+          <ul class="footer-links">
+            <li><a href="guide.html">Cẩm nang du lịch</a></li>
+            <li><a href="faq.html">Câu hỏi thường gặp</a></li>
+            <li><a href="feedback.html">Gửi góp ý</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Tài khoản</h6>
+          <ul class="footer-links">
+            <li><a href="login.html">Đăng nhập</a></li>
+            <li><a href="register.html">Đăng ký</a></li>
+            <li><a href="my-bookings.html">Đơn đặt tour</a></li>
+            <li><a href="profile.html">Hồ sơ cá nhân</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+        <span>&copy; <span data-year>2026</span> Khám phá Mỹ Tho — Đồ án Công nghệ Web, nhóm 2 sinh viên.</span>
+        <span>Hình ảnh, âm thanh, video: Wikimedia Commons (giấy phép tự do).</span>
+      </div>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Lên đầu trang">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/forms.js"></script>
+</body>
+</html>
