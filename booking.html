@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đặt tour | Khám phá Mỹ Tho</title>
+  <meta name="description" content="Đặt tour du lịch Mỹ Tho trực tuyến: chọn tour, ngày đi, số khách, tính tạm tính và xác nhận đặt.">
+  <link rel="icon" href="assets/img/hero-binh-minh.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+</head>
+<body data-page="booking">
+  <a class="visually-hidden-focusable" href="#main-content">Bỏ qua điều hướng</a>
+  <nav class="navbar navbar-expand-xl navbar-mt sticky-top" id="mainNav" aria-label="Menu chính">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-mt" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><i class="bi bi-water"></i></span>
+        Khám phá Mỹ Tho
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false" aria-label="Mở menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-xl-center gap-xl-1">
+          <li class="nav-item"><a class="nav-link" data-nav="index" href="index.html">Trang chủ</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="about" href="about.html">Giới thiệu</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="destinations" href="destinations.html">Điểm đến</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="tours" href="tours.html">Tour</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="gallery" href="gallery.html">Thư viện</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="news" href="news.html">Tin tức</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="guide" href="guide.html">Cẩm nang</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="contact" href="contact.html">Liên hệ</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="bi bi-person-circle me-1"></i>Tài khoản
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Đăng nhập</a></li>
+              <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Đăng ký</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="my-bookings.html"><i class="bi bi-journal-check me-2"></i>Đơn đặt tour</a></li>
+              <li><a class="dropdown-item" href="profile.html"><i class="bi bi-person-vcard me-2"></i>Hồ sơ cá nhân</a></li>
+              <li><a class="dropdown-item" href="feedback.html"><i class="bi bi-chat-heart me-2"></i>Góp ý</a></li>
+            </ul>
+          </li>
+          <li class="nav-item ms-xl-2 mt-2 mt-xl-0">
+            <a class="btn btn-primary btn-sm px-3" href="booking.html"><i class="bi bi-calendar2-check me-1"></i>Đặt tour</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main id="main-content">
+    <header class="page-banner">
+      <div class="container">
+        <h1>Đặt tour</h1>
+        <p>Chọn tour, ngày đi và số khách — hệ thống tự cập nhật tạm tính và xác nhận thông tin trước khi gửi.</p>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Đặt tour</li>
+          </ol>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-7">
+            <div class="form-card">
+              <h2 class="h5 mb-1">Thông tin đặt tour</h2>
+              <p class="form-hint mb-4">Các trường có dấu <span class="required-mark">*</span> là bắt buộc.</p>
+              <form id="bookingForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-12">
+                    <label class="form-label" for="bkTour">Chọn tour <span class="required-mark">*</span></label>
+                    <select class="form-select" id="bkTour" name="tour">
+                      <option value="">— Chọn tour —</option>
+                    <option value="cu-lao-thoi-son" data-price="320000">Tour Cù lao Thới Sơn nửa ngày — 320.000đ/khách</option>
+                    <option value="vinh-trang-bo-ke" data-price="250000">Tour Chùa Vĩnh Tràng – Bờ kè sông Bảo Định — 250.000đ/khách</option>
+                    <option value="am-thuc-dem" data-price="390000">Tour ẩm thực đêm Mỹ Tho — 390.000đ/khách</option>
+                    <option value="xe-dap-lang-que" data-price="280000">Tour xe đạp làng quê Mỹ Tho — 280.000đ/khách</option>
+                    <option value="my-tho-ben-tre" data-price="520000">Tour Mỹ Tho – cầu Rạch Miễu – Bến Tre — 520.000đ/khách</option>
+                    <option value="binh-minh-song-tien" data-price="450000">Tour sông Tiền bình minh bằng thuyền — 450.000đ/khách</option>
+                    <option value="my-tho-ve-dem" data-price="300000">Tour Mỹ Tho về đêm — 300.000đ/khách</option>
+                    <option value="tam-linh-cao-dai" data-price="350000">Tour tâm linh Vĩnh Tràng – Cao Đài — 350.000đ/khách</option>
+                    </select>
+                    <div class="error-text" data-error-for="bkTour">Vui lòng chọn một tour.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="bkDate">Ngày khởi hành <span class="required-mark">*</span></label>
+                    <input type="date" class="form-control" id="bkDate" name="date" min="2026-12-17">
+                    <div class="error-text" data-error-for="bkDate">Vui lòng chọn ngày từ hôm nay trở đi.</div>
+                  </div>
+                  <div class="col-md-3">
+                    <label class="form-label" for="bkAdults">Người lớn <span class="required-mark">*</span></label>
+                    <input type="number" class="form-control" id="bkAdults" name="adults" min="1" max="15" value="1">
+                    <div class="error-text" data-error-for="bkAdults">Từ 1 đến 15.</div>
+                  </div>
+                  <div class="col-md-3">
+                    <label class="form-label" for="bkChildren">Trẻ em (5–10 tuổi)</label>
+                    <input type="number" class="form-control" id="bkChildren" name="children" min="0" max="10" value="0">
+                    <div class="error-text" data-error-for="bkChildren">Từ 0 đến 10.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="bkName">Họ và tên người đặt <span class="required-mark">*</span></label>
+                    <input type="text" class="form-control" id="bkName" name="name" autocomplete="name" placeholder="Nguyễn Văn A">
+                    <div class="error-text" data-error-for="bkName">Vui lòng nhập họ tên (ít nhất 2 ký tự).</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="bkPhone">Số điện thoại <span class="required-mark">*</span></label>
+                    <input type="tel" class="form-control" id="bkPhone" name="phone" autocomplete="tel" placeholder="0912345678" inputmode="numeric">
+                    <div class="error-text" data-error-for="bkPhone">Số điện thoại phải gồm 10 chữ số.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="bkEmail">Email <span class="required-mark">*</span></label>
+                    <input type="email" class="form-control" id="bkEmail" name="email" autocomplete="email" placeholder="ban@example.com">
+                    <div class="error-text" data-error-for="bkEmail">Email không đúng định dạng.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="bkNote">Ghi chú thêm</label>
+                    <textarea class="form-control" id="bkNote" name="note" rows="3" maxlength="300" placeholder="Yêu cầu ăn chay, đón tại khách sạn..."></textarea>
+                    <div class="error-text" data-error-for="bkNote">Ghi chú tối đa 300 ký tự.</div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="bkAgree" name="agree">
+                      <label class="form-check-label" for="bkAgree">Tôi đã đọc và đồng ý với điều kiện hủy tour (hủy trước 48 giờ được hoàn 50% — mô phỏng).</label>
+                    </div>
+                    <div class="error-text" data-error-for="bkAgree">Bạn cần đồng ý với điều kiện đặt tour.</div>
+                  </div>
+                  <div class="col-12 d-flex flex-wrap gap-2">
+                    <button class="btn btn-primary" type="submit"><i class="bi bi-calendar2-check me-1"></i>Đặt tour</button>
+                    <button class="btn btn-outline-primary" type="reset">Nhập lại</button>
+                  </div>
+                </div>
+              </form>
+              <div class="alert alert-soft-success mt-4 d-none" id="bookingSuccess" role="status">
+                <i class="bi bi-check-circle me-1"></i>
+                <span id="bookingSuccessText">Đặt tour thành công! Mã đơn của bạn là MT2026 (mô phỏng).</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="sidebar-card sidebar-sticky">
+              <h2 class="h6 mb-3"><i class="bi bi-receipt me-1" style="color: var(--mt-primary);"></i>Tóm tắt đơn đặt</h2>
+              <ul class="info-list mb-3">
+                <li><span class="label">Tour</span><span class="value" id="sumTour">Chưa chọn</span></li>
+                <li><span class="label">Ngày đi</span><span class="value" id="sumDate">Chưa chọn</span></li>
+                <li><span class="label">Người lớn</span><span class="value" id="sumAdults">1 × 0đ</span></li>
+                <li><span class="label">Trẻ em (50%)</span><span class="value" id="sumChildren">0 × 0đ</span></li>
+                <li class="border-0 pt-2"><span class="label fw-semibold">Tổng tiền</span><span class="value fs-5 price-text" id="sumTotal">0đ</span></li>
+              </ul>
+              <div class="alert alert-soft-success py-2 px-3 small mb-0">
+                <i class="bi bi-shield-check me-1"></i>Đây là quy trình mô phỏng, không có giao dịch thật nào được thực hiện.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="bookingModalTitle">Xác nhận đặt tour</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+          </div>
+          <div class="modal-body">
+            <ul class="info-list mb-0" id="bookingModalBody"></ul>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-primary" data-bs-dismiss="modal">Quay lại sửa</button>
+            <button type="button" class="btn btn-primary" id="bookingConfirm">Xác nhận đặt</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+  <footer class="footer-mt">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand mb-2"><i class="bi bi-water me-1"></i>Khám phá Mỹ Tho</div>
+          <p class="mb-3 small">Website du lịch Mỹ Tho — đồ án môn Công nghệ Web. Toàn bộ giá tour, lịch trình và
+            thông tin liên hệ là dữ liệu mẫu do nhóm biên soạn để minh họa.</p>
+          <div class="d-flex gap-2">
+            <a href="contact.html" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Liên hệ"><i class="bi bi-envelope"></i></a>
+            <a href="gallery.html" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Thư viện ảnh"><i class="bi bi-images"></i></a>
+            <a href="faq.html" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Câu hỏi thường gặp"><i class="bi bi-question-circle"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Khám phá</h6>
+          <ul class="footer-links">
+            <li><a href="about.html">Giới thiệu Mỹ Tho</a></li>
+            <li><a href="destinations.html">Điểm đến</a></li>
+            <li><a href="gallery.html">Thư viện ảnh</a></li>
+            <li><a href="news.html">Tin tức</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Dịch vụ</h6>
+          <ul class="footer-links">
+            <li><a href="tours.html">Danh sách tour</a></li>
+            <li><a href="schedule.html">Lịch khởi hành</a></li>
+            <li><a href="booking.html">Đặt tour</a></li>
+            <li><a href="checkout.html">Thanh toán</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Hỗ trợ</h6>
+          <ul class="footer-links">
+            <li><a href="guide.html">Cẩm nang du lịch</a></li>
+            <li><a href="faq.html">Câu hỏi thường gặp</a></li>
+            <li><a href="feedback.html">Gửi góp ý</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Tài khoản</h6>
+          <ul class="footer-links">
+            <li><a href="login.html">Đăng nhập</a></li>
+            <li><a href="register.html">Đăng ký</a></li>
+            <li><a href="my-bookings.html">Đơn đặt tour</a></li>
+            <li><a href="profile.html">Hồ sơ cá nhân</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+        <span>&copy; <span data-year>2026</span> Khám phá Mỹ Tho — Đồ án Công nghệ Web, nhóm 2 sinh viên.</span>
+        <span>Hình ảnh, âm thanh, video: Wikimedia Commons (giấy phép tự do).</span>
+      </div>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Lên đầu trang">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+</body>
+</html>

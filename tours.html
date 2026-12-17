@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tour du lịch | Khám phá Mỹ Tho</title>
+  <meta name="description" content="Các tour du lịch Mỹ Tho: cù lao Thới Sơn, Chùa Vĩnh Tràng, ẩm thực đêm, xe đạp làng quê, bình minh sông Tiền.">
+  <link rel="icon" href="assets/img/hero-binh-minh.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+</head>
+<body data-page="tours">
+  <a class="visually-hidden-focusable" href="#main-content">Bỏ qua điều hướng</a>
+  <nav class="navbar navbar-expand-xl navbar-mt sticky-top" id="mainNav" aria-label="Menu chính">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-mt" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><i class="bi bi-water"></i></span>
+        Khám phá Mỹ Tho
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false" aria-label="Mở menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-xl-center gap-xl-1">
+          <li class="nav-item"><a class="nav-link" data-nav="index" href="index.html">Trang chủ</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="about" href="about.html">Giới thiệu</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="destinations" href="destinations.html">Điểm đến</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="tours" href="tours.html">Tour</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="gallery" href="gallery.html">Thư viện</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="news" href="news.html">Tin tức</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="guide" href="guide.html">Cẩm nang</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="contact" href="contact.html">Liên hệ</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="bi bi-person-circle me-1"></i>Tài khoản
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Đăng nhập</a></li>
+              <li><a class="dropdown-item" href="register.html"><i class="bi bi-person-plus me-2"></i>Đăng ký</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="my-bookings.html"><i class="bi bi-journal-check me-2"></i>Đơn đặt tour</a></li>
+              <li><a class="dropdown-item" href="profile.html"><i class="bi bi-person-vcard me-2"></i>Hồ sơ cá nhân</a></li>
+              <li><a class="dropdown-item" href="feedback.html"><i class="bi bi-chat-heart me-2"></i>Góp ý</a></li>
+            </ul>
+          </li>
+          <li class="nav-item ms-xl-2 mt-2 mt-xl-0">
+            <a class="btn btn-primary btn-sm px-3" href="booking.html"><i class="bi bi-calendar2-check me-1"></i>Đặt tour</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main id="main-content">
+    <header class="page-banner">
+      <div class="container">
+        <h1>Danh sách tour</h1>
+        <p>Tám hành trình tiêu biểu quanh Mỹ Tho — lọc theo nhóm tour, ngân sách và sắp xếp theo giá.</p>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Tour</li>
+          </ol>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar row g-3 align-items-end mb-4">
+          <div class="col-lg-4">
+            <label class="form-label" for="tSearch">Tìm tour</label>
+            <div class="input-group">
+              <span class="input-group-text bg-white border-end-0"><i class="bi bi-search"></i></span>
+              <input type="search" class="form-control border-start-0" id="tSearch" placeholder="Nhập tên tour...">
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <label class="form-label" for="tCat">Nhóm tour</label>
+            <select class="form-select" id="tCat">
+              <option value="">Tất cả nhóm</option>
+              <option value="cu-lao">Cù lao</option>
+              <option value="tam-linh">Tâm linh</option>
+              <option value="am-thuc">Ẩm thực</option>
+              <option value="trai-nghiem">Trải nghiệm</option>
+              <option value="van-hoa">Văn hóa</option>
+            </select>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <label class="form-label" for="tSort">Sắp xếp theo</label>
+            <select class="form-select" id="tSort">
+              <option value="price-asc">Giá thấp → cao</option>
+              <option value="price-desc">Giá cao → thấp</option>
+              <option value="rating">Đánh giá cao nhất</option>
+              <option value="name">Tên A → Z</option>
+            </select>
+          </div>
+          <div class="col-lg-2 d-grid">
+            <button class="btn btn-outline-primary" type="button" id="tReset"><i class="bi bi-arrow-counterclockwise me-1"></i>Đặt lại</button>
+          </div>
+        </div>
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+          <p class="result-count mb-0" id="tourCount" aria-live="polite">Hiển thị 8 / 8 tour</p>
+          <span class="badge-soft accent"><i class="bi bi-info-circle me-1"></i>Giá tour mang tính minh họa</span>
+        </div>
+        <div class="row g-4" id="tourGrid">
+            <div class="col-md-6 col-lg-4 tour-item" data-cat="cu-lao" data-name="tour cù lao thới sơn nửa ngày"
+                 data-price="320000" data-rating="4.8" data-slug="cu-lao-thoi-son">
+              <article class="card-mt h-100">
+                <div class="thumb-wrap">
+                  <span class="thumb-badge">Cù lao</span>
+                  <a href="tour-detail.html?tour=cu-lao-thoi-son" aria-label="Xem tour Tour Cù lao Thới Sơn nửa ngày">
+                    <img src="assets/img/thoi-son-canal.jpg" alt="Rạch nhỏ ở cù lao Thới Sơn, Mỹ Tho" loading="lazy" width="640" height="480">
+                  </a>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h2 class="card-title h6"><a href="tour-detail.html?tour=cu-lao-thoi-son">Tour Cù lao Thới Sơn nửa ngày</a></h2>
+                  <p class="card-text flex-grow-1">Thuyền dọc sông Tiền, ghé cù lao Thới Sơn thưởng trà mật ong, nghe đờn ca tài tử và đạp xe qua vườn trái cây.</p>
+                  <div class="meta-row mb-3">
+                    <span><i class="bi bi-clock"></i> 4 giờ</span>
+                    <span class="rating-text"><i class="bi bi-star-fill"></i> 4.8</span>
+                    <span><i class="bi bi-people"></i> Tối đa 15 khách</span>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <span class="price-text">320.000đ<small class="fw-normal text-muted">/khách</small></span>
+                    <a class="btn btn-primary btn-sm" href="tour-detail.html?tour=cu-lao-thoi-son">Xem tour</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 tour-item" data-cat="tam-linh" data-name="tour chùa vĩnh tràng – bờ kè sông bảo định"
+                 data-price="250000" data-rating="4.7" data-slug="vinh-trang-bo-ke">
+              <article class="card-mt h-100">
+                <div class="thumb-wrap">
+                  <span class="thumb-badge">Tâm linh</span>
+                  <a href="tour-detail.html?tour=vinh-trang-bo-ke" aria-label="Xem tour Tour Chùa Vĩnh Tràng – Bờ kè sông Bảo Định">
+                    <img src="assets/img/vinh-trang-main.jpg" alt="Chùa Vĩnh Tràng nhìn từ sân chùa" loading="lazy" width="640" height="480">
+                  </a>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h2 class="card-title h6"><a href="tour-detail.html?tour=vinh-trang-bo-ke">Tour Chùa Vĩnh Tràng – Bờ kè sông Bảo Định</a></h2>
+                  <p class="card-text flex-grow-1">Tham quan ngôi cổ tự hơn 170 năm tuổi rồi dạo phố bờ kè sông Bảo Định lúc chiều muộn.</p>
+                  <div class="meta-row mb-3">
+                    <span><i class="bi bi-clock"></i> 3 giờ</span>
+                    <span class="rating-text"><i class="bi bi-star-fill"></i> 4.7</span>
+                    <span><i class="bi bi-people"></i> Tối đa 15 khách</span>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <span class="price-text">250.000đ<small class="fw-normal text-muted">/khách</small></span>
+                    <a class="btn btn-primary btn-sm" href="tour-detail.html?tour=vinh-trang-bo-ke">Xem tour</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 tour-item" data-cat="am-thuc" data-name="tour ẩm thực đêm mỹ tho"
+                 data-price="390000" data-rating="4.6" data-slug="am-thuc-dem">
+              <article class="card-mt h-100">
+                <div class="thumb-wrap">
+                  <span class="thumb-badge">Ẩm thực</span>
+                  <a href="tour-detail.html?tour=am-thuc-dem" aria-label="Xem tour Tour ẩm thực đêm Mỹ Tho">
+                    <img src="assets/img/cho-dem.jpg" alt="Chợ đêm ăn uống ở Phường 1, Mỹ Tho" loading="lazy" width="640" height="480">
+                  </a>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h2 class="card-title h6"><a href="tour-detail.html?tour=am-thuc-dem">Tour ẩm thực đêm Mỹ Tho</a></h2>
+                  <p class="card-text flex-grow-1">Đi bộ xuyên chợ đêm, thử 5 món ăn đặc trưng và nghe kể chuyện ẩm thực đất Tiền Giang.</p>
+                  <div class="meta-row mb-3">
+                    <span><i class="bi bi-clock"></i> 3 giờ</span>
+                    <span class="rating-text"><i class="bi bi-star-fill"></i> 4.6</span>
+                    <span><i class="bi bi-people"></i> Tối đa 15 khách</span>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <span class="price-text">390.000đ<small class="fw-normal text-muted">/khách</small></span>
+                    <a class="btn btn-primary btn-sm" href="tour-detail.html?tour=am-thuc-dem">Xem tour</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 tour-item" data-cat="trai-nghiem" data-name="tour xe đạp làng quê mỹ tho"
+                 data-price="280000" data-rating="4.5" data-slug="xe-dap-lang-que">
+              <article class="card-mt h-100">
+                <div class="thumb-wrap">
+                  <span class="thumb-badge">Trải nghiệm</span>
+                  <a href="tour-detail.html?tour=xe-dap-lang-que" aria-label="Xem tour Tour xe đạp làng quê Mỹ Tho">
+                    <img src="assets/img/canal-2.jpg" alt="Thuyền trên rạch miền Tây ở Mỹ Tho" loading="lazy" width="640" height="480">
+                  </a>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h2 class="card-title h6"><a href="tour-detail.html?tour=xe-dap-lang-que">Tour xe đạp làng quê Mỹ Tho</a></h2>
+                  <p class="card-text flex-grow-1">Đạp xe len lỏi đường quê, ghé vườn rau, lò bánh và những con rạch yên ả của vùng ven thành phố.</p>
+                  <div class="meta-row mb-3">
+                    <span><i class="bi bi-clock"></i> 4 giờ</span>
+                    <span class="rating-text"><i class="bi bi-star-fill"></i> 4.5</span>
+                    <span><i class="bi bi-people"></i> Tối đa 15 khách</span>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <span class="price-text">280.000đ<small class="fw-normal text-muted">/khách</small></span>
+                    <a class="btn btn-primary btn-sm" href="tour-detail.html?tour=xe-dap-lang-que">Xem tour</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 tour-item" data-cat="trai-nghiem" data-name="tour mỹ tho – cầu rạch miễu – bến tre"
+                 data-price="520000" data-rating="4.6" data-slug="my-tho-ben-tre">
+              <article class="card-mt h-100">
+                <div class="thumb-wrap">
+                  <span class="thumb-badge">Trải nghiệm</span>
+                  <a href="tour-detail.html?tour=my-tho-ben-tre" aria-label="Xem tour Tour Mỹ Tho – cầu Rạch Miễu – Bến Tre">
+                    <img src="assets/img/cau-rach-mieu.jpg" alt="Cầu Rạch Miễu nối Mỹ Tho với Bến Tre" loading="lazy" width="640" height="480">
+                  </a>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h2 class="card-title h6"><a href="tour-detail.html?tour=my-tho-ben-tre">Tour Mỹ Tho – cầu Rạch Miễu – Bến Tre</a></h2>
+                  <p class="card-text flex-grow-1">Băng qua cầu Rạch Miễu, ghé xứ dừa Bến Tre trong hành trình một ngày từ Mỹ Tho.</p>
+                  <div class="meta-row mb-3">
+                    <span><i class="bi bi-clock"></i> 1 ngày</span>
+                    <span class="rating-text"><i class="bi bi-star-fill"></i> 4.6</span>
+                    <span><i class="bi bi-people"></i> Tối đa 15 khách</span>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <span class="price-text">520.000đ<small class="fw-normal text-muted">/khách</small></span>
+                    <a class="btn btn-primary btn-sm" href="tour-detail.html?tour=my-tho-ben-tre">Xem tour</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 tour-item" data-cat="cu-lao" data-name="tour sông tiền bình minh bằng thuyền"
+                 data-price="450000" data-rating="4.9" data-slug="binh-minh-song-tien">
+              <article class="card-mt h-100">
+                <div class="thumb-wrap">
+                  <span class="thumb-badge">Cù lao</span>
+                  <a href="tour-detail.html?tour=binh-minh-song-tien" aria-label="Xem tour Tour sông Tiền bình minh bằng thuyền">
+                    <img src="assets/img/hero-binh-minh.jpg" alt="Bình minh trên sông Tiền, thành phố Mỹ Tho" loading="lazy" width="640" height="480">
+                  </a>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h2 class="card-title h6"><a href="tour-detail.html?tour=binh-minh-song-tien">Tour sông Tiền bình minh bằng thuyền</a></h2>
+                  <p class="card-text flex-grow-1">Xuất phát từ 5 giờ sáng, ngắm mặt trời mọc trên sông Tiền và chợ sớm của cư dân miền nước nổi.</p>
+                  <div class="meta-row mb-3">
+                    <span><i class="bi bi-clock"></i> 3 giờ</span>
+                    <span class="rating-text"><i class="bi bi-star-fill"></i> 4.9</span>
+                    <span><i class="bi bi-people"></i> Tối đa 15 khách</span>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <span class="price-text">450.000đ<small class="fw-normal text-muted">/khách</small></span>
+                    <a class="btn btn-primary btn-sm" href="tour-detail.html?tour=binh-minh-song-tien">Xem tour</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 tour-item" data-cat="van-hoa" data-name="tour mỹ tho về đêm"
+                 data-price="300000" data-rating="4.4" data-slug="my-tho-ve-dem">
+              <article class="card-mt h-100">
+                <div class="thumb-wrap">
+                  <span class="thumb-badge">Văn hóa</span>
+                  <a href="tour-detail.html?tour=my-tho-ve-dem" aria-label="Xem tour Tour Mỹ Tho về đêm">
+                    <img src="assets/img/bo-ke-dem-sao.jpg" alt="Bầu trời đêm ở công viên bờ kè sông Bảo Định" loading="lazy" width="640" height="480">
+                  </a>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h2 class="card-title h6"><a href="tour-detail.html?tour=my-tho-ve-dem">Tour Mỹ Tho về đêm</a></h2>
+                  <p class="card-text flex-grow-1">Đi bộ phố đi bộ bờ kè, ngắm cầu Nguyễn Trãi lên đèn và ghé chợ đêm Mỹ Tho.</p>
+                  <div class="meta-row mb-3">
+                    <span><i class="bi bi-clock"></i> 2,5 giờ</span>
+                    <span class="rating-text"><i class="bi bi-star-fill"></i> 4.4</span>
+                    <span><i class="bi bi-people"></i> Tối đa 15 khách</span>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <span class="price-text">300.000đ<small class="fw-normal text-muted">/khách</small></span>
+                    <a class="btn btn-primary btn-sm" href="tour-detail.html?tour=my-tho-ve-dem">Xem tour</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 tour-item" data-cat="tam-linh" data-name="tour tâm linh vĩnh tràng – cao đài"
+                 data-price="350000" data-rating="4.5" data-slug="tam-linh-cao-dai">
+              <article class="card-mt h-100">
+                <div class="thumb-wrap">
+                  <span class="thumb-badge">Tâm linh</span>
+                  <a href="tour-detail.html?tour=tam-linh-cao-dai" aria-label="Xem tour Tour tâm linh Vĩnh Tràng – Cao Đài">
+                    <img src="assets/img/cao-dai.jpg" alt="Thánh thất Cao Đài tại Mỹ Tho" loading="lazy" width="640" height="480">
+                  </a>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h2 class="card-title h6"><a href="tour-detail.html?tour=tam-linh-cao-dai">Tour tâm linh Vĩnh Tràng – Cao Đài</a></h2>
+                  <p class="card-text flex-grow-1">Một buổi sáng tĩnh lặng giữa hai công trình tôn giáo đặc sắc: cổ tự Vĩnh Tràng và thánh thất Cao Đài.</p>
+                  <div class="meta-row mb-3">
+                    <span><i class="bi bi-clock"></i> 4 giờ</span>
+                    <span class="rating-text"><i class="bi bi-star-fill"></i> 4.5</span>
+                    <span><i class="bi bi-people"></i> Tối đa 15 khách</span>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <span class="price-text">350.000đ<small class="fw-normal text-muted">/khách</small></span>
+                    <a class="btn btn-primary btn-sm" href="tour-detail.html?tour=tam-linh-cao-dai">Xem tour</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+        </div>
+        <div class="empty-state mt-4 d-none" id="tourEmpty">
+          <i class="bi bi-search fs-2 d-block mb-2"></i>
+          <p class="mb-2">Không có tour nào phù hợp với bộ lọc hiện tại.</p>
+          <button class="btn btn-primary btn-sm" type="button" id="tourEmptyReset">Xóa bộ lọc</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer-mt">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand mb-2"><i class="bi bi-water me-1"></i>Khám phá Mỹ Tho</div>
+          <p class="mb-3 small">Website du lịch Mỹ Tho — đồ án môn Công nghệ Web. Toàn bộ giá tour, lịch trình và
+            thông tin liên hệ là dữ liệu mẫu do nhóm biên soạn để minh họa.</p>
+          <div class="d-flex gap-2">
+            <a href="contact.html" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Liên hệ"><i class="bi bi-envelope"></i></a>
+            <a href="gallery.html" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Thư viện ảnh"><i class="bi bi-images"></i></a>
+            <a href="faq.html" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Câu hỏi thường gặp"><i class="bi bi-question-circle"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Khám phá</h6>
+          <ul class="footer-links">
+            <li><a href="about.html">Giới thiệu Mỹ Tho</a></li>
+            <li><a href="destinations.html">Điểm đến</a></li>
+            <li><a href="gallery.html">Thư viện ảnh</a></li>
+            <li><a href="news.html">Tin tức</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Dịch vụ</h6>
+          <ul class="footer-links">
+            <li><a href="tours.html">Danh sách tour</a></li>
+            <li><a href="schedule.html">Lịch khởi hành</a></li>
+            <li><a href="booking.html">Đặt tour</a></li>
+            <li><a href="checkout.html">Thanh toán</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Hỗ trợ</h6>
+          <ul class="footer-links">
+            <li><a href="guide.html">Cẩm nang du lịch</a></li>
+            <li><a href="faq.html">Câu hỏi thường gặp</a></li>
+            <li><a href="feedback.html">Gửi góp ý</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="mb-3">Tài khoản</h6>
+          <ul class="footer-links">
+            <li><a href="login.html">Đăng nhập</a></li>
+            <li><a href="register.html">Đăng ký</a></li>
+            <li><a href="my-bookings.html">Đơn đặt tour</a></li>
+            <li><a href="profile.html">Hồ sơ cá nhân</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+        <span>&copy; <span data-year>2026</span> Khám phá Mỹ Tho — Đồ án Công nghệ Web, nhóm 2 sinh viên.</span>
+        <span>Hình ảnh, âm thanh, video: Wikimedia Commons (giấy phép tự do).</span>
+      </div>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Lên đầu trang">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/tours.js"></script>
+</body>
+</html>
